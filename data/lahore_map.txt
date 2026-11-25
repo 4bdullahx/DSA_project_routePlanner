@@ -1,0 +1,53 @@
+# Lahore City Route Planner - demo map (20 places in Lahore, Pakistan)
+# Source: driving distances come from the OSRM routing engine (router.project-osrm.org, car profile),
+#   which routes over OpenStreetMap road data. Distances are in km, rounded to 0.1 km.
+# The data is DIRECTED: Lahore has one-way streets, so A->B is often a different length than B->A.
+# DIST <from> then 20 numbers = driving km from <from> to each place, in the same order as the PLACE lines.
+# Place coordinates (lat lon) are approximate hand-entered points (used for the GUI map only);
+#   OSRM snaps each point to the nearest drivable road (0 to ~570 m away).
+# OSRM returns the fastest route, so a detour through another place is sometimes shorter than the
+#   listed direct value; the graph algorithms (Dijkstra) are expected to find those cases.
+# Data (c) OpenStreetMap contributors, licensed under ODbL (https://www.openstreetmap.org/copyright)
+# Format:  PLACE <name> <category> <lat> <lon>     DIST <from> <20 km values>   (underscore = space in names)
+
+PLACE Allama_Iqbal_Airport transport 31.5216 74.4036
+PLACE Gaddafi_Stadium landmark 31.5133 74.3335
+PLACE Liberty_Market shopping 31.5113 74.3438
+PLACE MM_Alam_Road food 31.5135 74.3513
+PLACE Packages_Mall mall 31.4710 74.3556
+PLACE Emporium_Mall mall 31.4676 74.2655
+PLACE Fortress_Stadium shopping 31.5357 74.3572
+PLACE Lahore_Zoo landmark 31.5539 74.3292
+PLACE Railway_Station transport 31.5757 74.3350
+PLACE Lakshmi_Chowk food 31.5668 74.3303
+PLACE Anarkali_Bazaar shopping 31.5672 74.3118
+PLACE Lahore_Museum heritage 31.5685 74.3074
+PLACE Data_Darbar heritage 31.5785 74.3055
+PLACE Delhi_Gate heritage 31.5826 74.3375
+PLACE Wazir_Khan_Mosque heritage 31.5826 74.3235
+PLACE Lahore_Fort heritage 31.5882 74.3142
+PLACE Badshahi_Mosque heritage 31.5880 74.3108
+PLACE Minar_e_Pakistan heritage 31.5925 74.3095
+PLACE Shalimar_Gardens heritage 31.5827 74.3817
+PLACE Food_Street food 31.5885 74.3128
+
+DIST Allama_Iqbal_Airport 0.0 10.8 7.6 6.9 10.3 18.0 4.8 8.6 10.3 9.4 10.5 11.0 12.5 11.8 13.2 13.7 13.7 14.3 8.5 13.6
+DIST Gaddafi_Stadium 9.7 0.0 1.6 3.8 8.1 10.2 4.5 6.7 9.1 8.5 8.3 8.7 11.0 11.3 10.8 12.5 13.6 13.1 11.2 12.4
+DIST Liberty_Market 7.7 2.2 0.0 2.4 8.7 10.7 4.1 7.7 10.1 9.5 9.3 9.7 11.6 12.3 11.8 13.5 13.5 14.1 12.2 13.4
+DIST MM_Alam_Road 7.3 2.7 1.9 0.0 8.4 11.2 3.6 7.3 8.8 8.2 9.3 9.7 12.1 11.5 11.4 12.2 14.6 12.8 10.6 12.1
+DIST Packages_Mall 11.0 8.9 8.9 7.0 0.0 13.6 10.2 13.4 15.3 14.6 14.1 14.2 15.2 17.5 16.6 18.7 17.8 19.2 14.4 18.6
+DIST Emporium_Mall 18.6 10.5 11.0 13.2 13.6 0.0 14.5 14.0 16.5 15.8 15.2 15.3 16.3 18.6 17.7 19.9 18.9 20.4 18.5 19.8
+DIST Fortress_Stadium 6.0 5.9 4.5 4.2 11.0 13.2 0.0 3.7 5.2 4.5 5.6 6.1 7.6 6.6 7.8 8.6 8.6 9.1 7.2 8.5
+DIST Lahore_Zoo 9.4 6.7 7.1 6.8 13.5 13.9 5.3 0.0 3.2 2.6 2.6 3.1 4.6 4.6 5.1 6.6 5.4 7.2 8.2 6.5
+DIST Railway_Station 10.7 9.9 10.1 9.8 15.9 17.1 6.5 4.3 0.0 1.7 3.0 3.4 3.1 1.4 2.9 3.4 3.4 3.9 6.4 3.3
+DIST Lakshmi_Chowk 9.4 8.2 8.4 8.1 15.0 15.5 5.3 3.2 1.7 0.0 2.3 2.7 3.1 2.9 3.9 4.9 4.2 5.4 7.2 4.8
+DIST Anarkali_Bazaar 10.6 7.5 9.0 9.3 14.3 14.7 6.5 2.5 2.8 2.3 0.0 0.5 2.0 4.3 3.2 4.4 4.5 4.9 8.9 4.2
+DIST Lahore_Museum 11.2 7.8 9.3 9.9 14.6 15.1 7.1 3.1 3.4 2.9 1.3 0.0 1.6 4.9 3.8 6.2 4.1 6.7 9.5 6.1
+DIST Data_Darbar 13.0 9.6 11.1 11.5 16.4 16.8 8.9 5.2 3.8 4.2 3.4 2.8 0.0 4.7 3.5 5.0 2.9 5.5 9.6 4.9
+DIST Delhi_Gate 12.1 11.3 11.5 11.2 17.3 18.5 7.6 5.4 1.7 2.8 4.4 4.9 3.9 0.0 2.1 3.5 3.4 4.0 5.7 3.4
+DIST Wazir_Khan_Mosque 12.6 10.1 11.7 11.3 16.9 17.4 8.5 4.9 2.2 3.8 3.3 3.8 2.8 2.1 0.0 2.3 1.8 2.8 7.1 2.2
+DIST Lahore_Fort 15.9 12.5 14.0 14.4 19.3 19.7 11.8 8.1 6.7 7.1 6.3 5.7 5.0 7.6 5.1 0.0 3.3 1.3 12.6 0.1
+DIST Badshahi_Mosque 13.8 10.1 11.6 12.0 16.9 17.3 9.4 5.7 3.7 4.7 3.8 3.3 2.6 3.4 1.9 2.1 0.0 2.6 8.4 2.0
+DIST Minar_e_Pakistan 16.4 13.0 14.5 14.9 19.8 20.2 12.3 8.6 7.2 7.6 6.8 6.2 5.5 8.2 5.6 1.3 3.8 0.0 13.1 1.2
+DIST Shalimar_Gardens 8.5 10.9 11.1 10.8 13.7 18.1 8.3 8.6 6.5 6.8 8.5 8.9 8.7 5.3 6.9 8.2 8.1 8.7 0.0 8.1
+DIST Food_Street 15.8 12.4 13.9 14.2 19.1 19.6 11.7 8.0 6.6 7.0 6.1 5.6 4.9 7.5 4.9 0.1 3.2 1.2 12.5 0.0
