@@ -199,11 +199,11 @@ All 59 checks pass, including every case required by the brief:
 
 ## Group
 
-| Name | Roll number |
-|---|---|
-| _Member 1_ | _xxL-xxxx_ |
-| _Member 2_ | _xxL-xxxx_ |
-| _Member 3_ | _xxL-xxxx_ |
-| _Member 4 (optional)_ | _xxL-xxxx_ |
 
-Every member is expected to be able to explain, trace and modify **all** of the code.
+|---|---|
+| Abdullah bin faisal | 24i5143 |
+| Ali warraich | 24i-5100 |
+| hunainah amal khan | 24i-5086 |
+| areej kyani | 24i-5129 |
+
+
